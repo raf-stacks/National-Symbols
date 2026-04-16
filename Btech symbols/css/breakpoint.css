@@ -1,0 +1,103 @@
+@media (max-width: 768px) {
+    .hero-section {
+        height: 100vh; /* Force full height on mobile */
+    }
+    
+    .slide {
+        /* On mobile, centering the image horizontally is more important */
+        background-position: 50% 50%; 
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem; /* Shrink text so more image shows */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- Custom Audio Player Styling --- */
+.audio-player-container {
+    max-width: 400px;
+    margin: 0 auto 100px auto;
+    padding: 20px;
+    border: 1px solid #eee;
+    background: #fff;
+    text-align: center;
+}
+
+.player-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.player-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #888;
+}
+
+.play-btn {
+    background: none;
+    border: 1px solid #1a1a1a;
+    padding: 10px 30px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.play-btn:hover {
+    background: #1a1a1a;
+    color: #fff;
+}
+
+/* Simple Visualizer Animation */
+.audio-visualizer {
+    display: flex;
+    gap: 3px;
+    height: 20px;
+    align-items: flex-end;
+}
+
+.audio-visualizer .bar {
+    width: 3px;
+    background: #d4af37;
+    height: 5px;
+}
+
+.playing .bar {
+    animation: bounce 0.5s ease infinite alternate;
+}
+
+@keyframes bounce {
+    from { height: 5px; }
+    to { height: 20px; }
+}
